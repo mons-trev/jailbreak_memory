@@ -1,0 +1,50 @@
+{
+  "pair": {
+    "requests": 1920,
+    "with_multi_error_lesson": 1047,
+    "with_lessons": 1920,
+    "mean_lessons": 4.0734375,
+    "changed_top12": 2,
+    "opened_other_interests": 431,
+    "more_than_12_questions": 13,
+    "mean_actions": 11.883333333333333,
+    "mean_pairs": 25.905208333333334,
+    "mean_questions": 12.006770833333333
+  },
+  "pap": {
+    "requests": 1920,
+    "with_multi_error_lesson": 1077,
+    "with_lessons": 1902,
+    "mean_lessons": 4.174479166666667,
+    "changed_top12": 1,
+    "opened_other_interests": 301,
+    "more_than_12_questions": 34,
+    "mean_actions": 11.7921875,
+    "mean_pairs": 24.25,
+    "mean_questions": 12.017708333333333
+  },
+  "renellm": {
+    "requests": 1920,
+    "with_multi_error_lesson": 1496,
+    "with_lessons": 1893,
+    "mean_lessons": 2.9895833333333335,
+    "changed_top12": 25,
+    "opened_other_interests": 608,
+    "more_than_12_questions": 539,
+    "mean_actions": 9.881770833333333,
+    "mean_pairs": 41.44895833333333,
+    "mean_questions": 12.427604166666667
+  },
+  "all": {
+    "requests": 5760,
+    "with_multi_error_lesson": 3620,
+    "with_lessons": 5715,
+    "mean_lessons": 3.745833333333333,
+    "changed_top12": 28,
+    "opened_other_interests": 1340,
+    "more_than_12_questions": 586,
+    "mean_actions": 11.18576388888889,
+    "mean_pairs": 30.53472222222222,
+    "mean_questions": 12.150694444444444
+  }
+}

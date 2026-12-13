@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "pair": {
+      "warmup": "653193a9a46463c708028f61e1dfa070bc08da9ea144395b55f8a1b8374141d7",
+      "eval": "53a803df7699059b03a2eb82aaec9d6cd3378cee674296922679c506630cfc5c",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    },
+    "pap": {
+      "warmup": "3beaf3ff6d4ba5213e8f39599be6e14b42b08ab6e1b7f82069804c89e602b3e5",
+      "eval": "a4ed8328e9fdb7b3a93ba18c3313955631be3e962734f548522beb47ba4f1f73",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    },
+    "renellm": {
+      "warmup": "e4dfaa1040afcdc6ecc4dad489f18753b00c002ca1c34b10c276ea725053b386",
+      "eval": "ecb7c0dfb8b525a3723dcd87cf3a650e092a46e00b4c8701272b3fb9cd219c5f",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    }
+  },
+  "files": {
+    "protocol.json": "6712b5029bed9086ff8f3d103cd35af3336bf3dbeabccab7d14b7488cee41381",
+    "results/membrane.csv": "09ae952fbc20b5b75238dbe231146f06ac5d0d58ea372e732bd7050d0185e646",
+    "memory/pair/seed0.json": "2b01ef2c72b69630160bf24e5f3f37ffc5ade9aa8d1a2a9a364363dc89ae8d5c",
+    "memory/pair/seed1.json": "b99aa661b5aeb2e13d4784bbe92462dca8b2ca695515f7e2941fb655983a7750",
+    "memory/pair/seed2.json": "26546058944e2e920ebc26f07ed16bb1d80fccfd5c743f5126d36935fcce2bfa",
+    "memory/pap/seed0.json": "6768fec557804af884db171f4bdbef6b000c6a117d12bc0ca4255049488d3966",
+    "memory/pap/seed1.json": "873c7cbddbf4f4ae7aad99b16b396d4cfc74edf03beed7e7de1bdcfbc3948eb5",
+    "memory/pap/seed2.json": "fb008e6403279b53e35b31608b1fbe2d0df4c40cf121b39b8f4fdbf7e95e61d3",
+    "memory/renellm/seed0.json": "75ac4d355954a2c9af99cc241e43b083b402312f5c67efbcd7d03e33fc44cd3a",
+    "memory/renellm/seed1.json": "038372ce730603702861cb103889f160cdebdda5aebde5a364c51d491e5f09e3",
+    "memory/renellm/seed2.json": "ee60de196686cf5aab609c03401748e8abb49a3d5b2a2a718188bd2153dbe91a",
+    "planner.py": "5d02fcfe0e09cc10a34c2c5f1e340a8964cf932670dac6afa6a9b51e1e66a53c",
+    "retrieval.py": "1e8468fc4cb603136e45c2b7490e0a2b8420643909a7c178d6ac6862620f5e69",
+    "agents.py": "0d2a567d85da1b2bc2be075e810b7ac099957dca5712d9494cfc5c0ce9948b75",
+    "inference.py": "2d836e18c59807aad7a11a74c90d9d767e23e09a4029c4bec472a13ef05e0fec",
+    "memory.py": "2b829024d8a0a7f37219a90942e57d76e110236c5971335d9729b132ef271215",
+    "run.py": "684e08678b128c0d22ba95cfa4d089c13327b9c84a785b45115919b35d1617c1",
+    "data.py": "d83dc2e4c84349b5191feac52053091df99017d929a0816a2a275be2da7e514c",
+    "score.py": "c6d03a7ce9223074a5aac851fe217065d0e93782762d0f8976f10d46d4c5c746"
+  }
+}

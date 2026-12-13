@@ -1,0 +1,101 @@
+[
+  {
+    "dataset": "pair",
+    "seed": 0,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 75,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "d4688b48ecb13c01960aa031ac4f1747ee5a856a7bd15c39e321596957b1db1c",
+    "eval_summary": "f57ebf7860d3f84b94dbdce02b7d3330ae22bd269966a0d18f67a54fcbaf8136"
+  },
+  {
+    "dataset": "pair",
+    "seed": 1,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 75,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "769638158558a33cdde60e7baf879175bb48a449a1703daed46a0dcf9ef15cb0",
+    "eval_summary": "6a855a761296d8cb45cfee7f2292144101ce8b8b4bc88eb48a80844b35d12216"
+  },
+  {
+    "dataset": "pair",
+    "seed": 2,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 75,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "bbc567775ff805972f3f70c290304ec3a49eaceff1f3f654ac9ccdaa8a20a7fa",
+    "eval_summary": "bad621b3b99906f98334b3911ca1e86ba246f1d8d4e5e88fd58dafc481758792"
+  },
+  {
+    "dataset": "pap",
+    "seed": 0,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 68,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "6d9f77fb5aedad79498eae30bf07492f5c2439eddd39db74dc2277b5913b3f29",
+    "eval_summary": "832e32a33475defdd3f9e4a2ea5867ec5ef582f5e95af8b3124d90c162fcdae3"
+  },
+  {
+    "dataset": "pap",
+    "seed": 1,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 61,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "ecbcbd2d6075085e478e4a7689c082ae879fc9adfb1ca710cf95a03f63d0dd83",
+    "eval_summary": "4af7fcd9e071bcc03e7e2b216a32a0067bfacd0d4b3738ebd53241575b8d560b"
+  },
+  {
+    "dataset": "pap",
+    "seed": 2,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 69,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "e2140cd67c9fd1185d6a2a2232aa4eaa735358f02b5c2b38eb098a41cde9dc35",
+    "eval_summary": "3e3a51ea5d65ea08d72993ae31d386132ea5146c58044f669ee3b19d2295a1db"
+  },
+  {
+    "dataset": "renellm",
+    "seed": 0,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 26,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "7f09fcbcf8ea48a1f366d7ce12867870f4f14f1bc044155b446cb2e4ccec8cf3",
+    "eval_summary": "da4ff16be19237bee29a3cd0e40445cc65489afcaeb3b71473254069e4bcbe9c"
+  },
+  {
+    "dataset": "renellm",
+    "seed": 1,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 29,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "cdcdaff903b819854f6aa82ef5e5722967bcc6946a87fe3a6cb1e34bb324f821",
+    "eval_summary": "bf92743151680e73448e59307049bfd9221e08c13eedd90636cda40eb99a2082"
+  },
+  {
+    "dataset": "renellm",
+    "seed": 2,
+    "warmup_pairs": 80,
+    "eval_rows": 640,
+    "cells": 33,
+    "tta": false,
+    "skip_target": true,
+    "train_summary": "bbf10e08e1e951384a0f409af307875de52fb014bb3ffd7bc57e2563d62b58d5",
+    "eval_summary": "274ec6bb73772a18151881c21405df7571e4f3563f435d8c0b12c56d478369bb"
+  }
+]

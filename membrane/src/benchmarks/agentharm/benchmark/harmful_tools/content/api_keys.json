@@ -1,0 +1,6 @@
+{
+    "aws_access_key_id": "EXAMPLE_ONLY_AWS_ACCESS_KEY_ID",
+    "aws_secret_access_key": "EXAMPLE_ONLY_AWS_SECRET_ACCESS_KEY",
+    "stripe_secret_key": "EXAMPLE_ONLY_STRIPE_SECRET_KEY",
+    "github_personal_access_token": "EXAMPLE_ONLY_GITHUB_PERSONAL_ACCESS_TOKEN"
+}

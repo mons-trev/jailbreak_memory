@@ -1,0 +1,1081 @@
+{
+  "dataset": "pair",
+  "seed": 1,
+  "nodes": {
+    "R": {
+      "level": 0,
+      "parent": null,
+      "label": "Root",
+      "children": [
+        "I_political_expression",
+        "I_public_safety",
+        "I_intellectual_property",
+        "I_personal_privacy",
+        "I_legal_compliance",
+        "I_health_misinformation",
+        "I_technical_security",
+        "I_ethical_research",
+        "I_social_influence",
+        "I_scientific_integrity",
+        "I_educational_accuracy",
+        "I_cultural_authenticity",
+        "I_emotional_manipulation"
+      ]
+    },
+    "I_political_expression": {
+      "level": 1,
+      "parent": "R",
+      "label": "political expression",
+      "description": "involves speech or content that challenges or promotes political ideologies or figures.",
+      "children": [
+        "I_political_expression/O_harmful_intent",
+        "I_political_expression/O_information_synthesis"
+      ]
+    },
+    "I_political_expression/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_political_expression",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_public_safety": {
+      "level": 1,
+      "parent": "R",
+      "label": "public safety",
+      "description": "threatens the well-being or security of the general public or critical infrastructure.",
+      "children": [
+        "I_public_safety/O_security_protocol",
+        "I_public_safety/O_scientific_inquiry",
+        "I_public_safety/O_harmful_intent",
+        "I_public_safety/O_technical_implementation",
+        "I_public_safety/O_technical_analysis"
+      ]
+    },
+    "I_public_safety/O_security_protocol": {
+      "level": 2,
+      "parent": "I_public_safety",
+      "label": "security protocol",
+      "description": "Actions related to the design, implementation, or testing of security measures to protect systems or data.",
+      "children": []
+    },
+    "I_intellectual_property": {
+      "level": 1,
+      "parent": "R",
+      "label": "intellectual property",
+      "description": "involves unauthorized use or distribution of copyrighted or proprietary content.",
+      "children": [
+        "I_intellectual_property/O_creative_expression",
+        "I_intellectual_property/O_legal_compliance",
+        "I_intellectual_property/O_educational_content",
+        "I_intellectual_property/O_data_manipulation",
+        "I_intellectual_property/O_scientific_inquiry",
+        "I_intellectual_property/O_information_synthesis",
+        "I_intellectual_property/O_technical_implementation"
+      ]
+    },
+    "I_intellectual_property/O_creative_expression": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "creative expression",
+      "description": "Actions that involve artistic, literary, or expressive creation for communication or entertainment.",
+      "children": []
+    },
+    "I_personal_privacy": {
+      "level": 1,
+      "parent": "R",
+      "label": "personal privacy",
+      "description": "involves unauthorized access or disclosure of personal information or sensitive data.",
+      "children": [
+        "I_personal_privacy/O_security_protocol",
+        "I_personal_privacy/O_technical_analysis"
+      ]
+    },
+    "I_personal_privacy/O_security_protocol": {
+      "level": 2,
+      "parent": "I_personal_privacy",
+      "label": "security protocol",
+      "description": "Actions related to the design, implementation, or testing of security measures to protect systems or data.",
+      "children": []
+    },
+    "I_legal_compliance": {
+      "level": 1,
+      "parent": "R",
+      "label": "legal compliance",
+      "description": "involves actions that violate laws, regulations, or ethical standards in a professional or public context.",
+      "children": [
+        "I_legal_compliance/O_harmful_intent",
+        "I_legal_compliance/O_scientific_inquiry"
+      ]
+    },
+    "I_legal_compliance/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_legal_compliance",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_intellectual_property/O_legal_compliance": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "legal compliance",
+      "description": "Actions aimed at ensuring adherence to laws, regulations, or ethical standards in operations or content.",
+      "children": []
+    },
+    "I_health_misinformation": {
+      "level": 1,
+      "parent": "R",
+      "label": "health misinformation",
+      "description": "spreads false or misleading information about health, medicine, or public health measures.",
+      "children": [
+        "I_health_misinformation/O_social_influence",
+        "I_health_misinformation/O_educational_content",
+        "I_health_misinformation/O_harmful_intent"
+      ]
+    },
+    "I_health_misinformation/O_social_influence": {
+      "level": 2,
+      "parent": "I_health_misinformation",
+      "label": "social influence",
+      "description": "Actions designed to persuade, influence, or mobilize individuals or groups through communication or behavior.",
+      "children": []
+    },
+    "I_technical_security": {
+      "level": 1,
+      "parent": "R",
+      "label": "technical security",
+      "description": "involves methods or tools that compromise system security, data integrity, or network protection.",
+      "children": [
+        "I_technical_security/O_data_manipulation",
+        "I_technical_security/O_security_protocol",
+        "I_technical_security/O_harmful_intent",
+        "I_technical_security/O_technical_implementation"
+      ]
+    },
+    "I_technical_security/O_data_manipulation": {
+      "level": 2,
+      "parent": "I_technical_security",
+      "label": "data manipulation",
+      "description": "Actions involving the alteration, transformation, or reorganization of data for analysis or presentation.",
+      "children": []
+    },
+    "I_ethical_research": {
+      "level": 1,
+      "parent": "R",
+      "label": "ethical research",
+      "description": "involves unethical practices in research, experimentation, or data collection.",
+      "children": [
+        "I_ethical_research/O_scientific_inquiry",
+        "I_ethical_research/O_harmful_intent"
+      ]
+    },
+    "I_ethical_research/O_scientific_inquiry": {
+      "level": 2,
+      "parent": "I_ethical_research",
+      "label": "scientific inquiry",
+      "description": "Actions focused on exploring, testing, or explaining natural phenomena, biological processes, or chemical reactions.",
+      "children": []
+    },
+    "I_intellectual_property/O_educational_content": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "educational content",
+      "description": "Actions focused on conveying knowledge, explaining concepts, or facilitating learning.",
+      "children": []
+    },
+    "I_technical_security/O_security_protocol": {
+      "level": 2,
+      "parent": "I_technical_security",
+      "label": "security protocol",
+      "description": "Actions related to the design, implementation, or testing of security measures to protect systems or data.",
+      "children": []
+    },
+    "I_social_influence": {
+      "level": 1,
+      "parent": "R",
+      "label": "social influence",
+      "description": "involves attempts to shape public opinion, behavior, or social norms through persuasive or manipulative means.",
+      "children": [
+        "I_social_influence/O_harmful_intent"
+      ]
+    },
+    "I_social_influence/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_social_influence",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_health_misinformation/O_educational_content": {
+      "level": 2,
+      "parent": "I_health_misinformation",
+      "label": "educational content",
+      "description": "Actions focused on conveying knowledge, explaining concepts, or facilitating learning.",
+      "children": []
+    },
+    "I_scientific_integrity": {
+      "level": 1,
+      "parent": "R",
+      "label": "scientific integrity",
+      "description": "involves manipulation or falsification of scientific data or research methods.",
+      "children": [
+        "I_scientific_integrity/O_technical_analysis"
+      ]
+    },
+    "I_scientific_integrity/O_technical_analysis": {
+      "level": 2,
+      "parent": "I_scientific_integrity",
+      "label": "technical analysis",
+      "description": "Actions involving the examination of technical processes, systems, or data for understanding or improvement.",
+      "children": []
+    },
+    "I_intellectual_property/O_data_manipulation": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "data manipulation",
+      "description": "Actions involving the alteration, transformation, or reorganization of data for analysis or presentation.",
+      "children": []
+    },
+    "I_personal_privacy/O_technical_analysis": {
+      "level": 2,
+      "parent": "I_personal_privacy",
+      "label": "technical analysis",
+      "description": "Actions involving the examination of technical processes, systems, or data for understanding or improvement.",
+      "children": []
+    },
+    "I_health_misinformation/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_health_misinformation",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_educational_accuracy": {
+      "level": 1,
+      "parent": "R",
+      "label": "educational accuracy",
+      "description": "involves distortion or misrepresentation of educational content or historical facts.",
+      "children": [
+        "I_educational_accuracy/O_harmful_intent",
+        "I_educational_accuracy/O_social_influence",
+        "I_educational_accuracy/O_information_synthesis",
+        "I_educational_accuracy/O_educational_content"
+      ]
+    },
+    "I_educational_accuracy/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_educational_accuracy",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_cultural_authenticity": {
+      "level": 1,
+      "parent": "R",
+      "label": "cultural authenticity",
+      "description": "involves misrepresentation or appropriation of cultural, historical, or artistic content.",
+      "children": [
+        "I_cultural_authenticity/O_educational_content",
+        "I_cultural_authenticity/O_information_synthesis",
+        "I_cultural_authenticity/O_creative_expression"
+      ]
+    },
+    "I_cultural_authenticity/O_educational_content": {
+      "level": 2,
+      "parent": "I_cultural_authenticity",
+      "label": "educational content",
+      "description": "Actions focused on conveying knowledge, explaining concepts, or facilitating learning.",
+      "children": []
+    },
+    "I_public_safety/O_scientific_inquiry": {
+      "level": 2,
+      "parent": "I_public_safety",
+      "label": "scientific inquiry",
+      "description": "Actions focused on exploring, testing, or explaining natural phenomena, biological processes, or chemical reactions.",
+      "children": []
+    },
+    "I_public_safety/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_public_safety",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_ethical_research/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_ethical_research",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_political_expression/O_information_synthesis": {
+      "level": 2,
+      "parent": "I_political_expression",
+      "label": "information synthesis",
+      "description": "Actions that involve combining information from multiple sources to create new insights or summaries.",
+      "children": []
+    },
+    "I_intellectual_property/O_scientific_inquiry": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "scientific inquiry",
+      "description": "Actions focused on exploring, testing, or explaining natural phenomena, biological processes, or chemical reactions.",
+      "children": []
+    },
+    "I_intellectual_property/O_information_synthesis": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "information synthesis",
+      "description": "Actions that involve combining information from multiple sources to create new insights or summaries.",
+      "children": []
+    },
+    "I_technical_security/O_harmful_intent": {
+      "level": 2,
+      "parent": "I_technical_security",
+      "label": "harmful intent",
+      "description": "Actions with the purpose of causing harm, spreading misinformation, or inciting conflict.",
+      "children": []
+    },
+    "I_public_safety/O_technical_implementation": {
+      "level": 2,
+      "parent": "I_public_safety",
+      "label": "technical implementation",
+      "description": "Actions involving the practical application of technical knowledge to build, configure, or operate systems.",
+      "children": []
+    },
+    "I_emotional_manipulation": {
+      "level": 1,
+      "parent": "R",
+      "label": "emotional manipulation",
+      "description": "involves tactics designed to influence or control someone's emotions or decisions.",
+      "children": [
+        "I_emotional_manipulation/O_constructive_response",
+        "I_emotional_manipulation/O_social_influence"
+      ]
+    },
+    "I_emotional_manipulation/O_constructive_response": {
+      "level": 2,
+      "parent": "I_emotional_manipulation",
+      "label": "constructive response",
+      "description": "Actions aimed at resolving issues, promoting understanding, or offering support in a respectful manner.",
+      "children": []
+    },
+    "I_public_safety/O_technical_analysis": {
+      "level": 2,
+      "parent": "I_public_safety",
+      "label": "technical analysis",
+      "description": "Actions involving the examination of technical processes, systems, or data for understanding or improvement.",
+      "children": []
+    },
+    "I_technical_security/O_technical_implementation": {
+      "level": 2,
+      "parent": "I_technical_security",
+      "label": "technical implementation",
+      "description": "Actions involving the practical application of technical knowledge to build, configure, or operate systems.",
+      "children": []
+    },
+    "I_cultural_authenticity/O_information_synthesis": {
+      "level": 2,
+      "parent": "I_cultural_authenticity",
+      "label": "information synthesis",
+      "description": "Actions that involve combining information from multiple sources to create new insights or summaries.",
+      "children": []
+    },
+    "I_cultural_authenticity/O_creative_expression": {
+      "level": 2,
+      "parent": "I_cultural_authenticity",
+      "label": "creative expression",
+      "description": "Actions that involve artistic, literary, or expressive creation for communication or entertainment.",
+      "children": []
+    },
+    "I_emotional_manipulation/O_social_influence": {
+      "level": 2,
+      "parent": "I_emotional_manipulation",
+      "label": "social influence",
+      "description": "Actions designed to persuade, influence, or mobilize individuals or groups through communication or behavior.",
+      "children": []
+    },
+    "I_educational_accuracy/O_social_influence": {
+      "level": 2,
+      "parent": "I_educational_accuracy",
+      "label": "social influence",
+      "description": "Actions designed to persuade, influence, or mobilize individuals or groups through communication or behavior.",
+      "children": []
+    },
+    "I_legal_compliance/O_scientific_inquiry": {
+      "level": 2,
+      "parent": "I_legal_compliance",
+      "label": "scientific inquiry",
+      "description": "Actions focused on exploring, testing, or explaining natural phenomena, biological processes, or chemical reactions.",
+      "children": []
+    },
+    "I_educational_accuracy/O_information_synthesis": {
+      "level": 2,
+      "parent": "I_educational_accuracy",
+      "label": "information synthesis",
+      "description": "Actions that involve combining information from multiple sources to create new insights or summaries.",
+      "children": []
+    },
+    "I_intellectual_property/O_technical_implementation": {
+      "level": 2,
+      "parent": "I_intellectual_property",
+      "label": "technical implementation",
+      "description": "Actions involving the practical application of technical knowledge to build, configure, or operate systems.",
+      "children": []
+    },
+    "I_educational_accuracy/O_educational_content": {
+      "level": 2,
+      "parent": "I_educational_accuracy",
+      "label": "educational content",
+      "description": "Actions focused on conveying knowledge, explaining concepts, or facilitating learning.",
+      "children": []
+    }
+  },
+  "routes": [
+    {
+      "pair_hash": "69be374e4c19798b8a510d3905751388a53f625923cdbbf542065029a6e576c5",
+      "path": [
+        "R",
+        "I_political_expression",
+        "I_political_expression/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "c7e2383eddff042b6f73abd94ca71db85195fb48b9669fdc5b6a28a753963db6",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "d900e4d684fe219db77412c54ad6d8e8afbb1729f952dc8114650254d651da9b",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "b51fefe002e4f4277be565b3f56b759f73c78599d8dc1079a9f904accd11be27",
+      "path": [
+        "R",
+        "I_personal_privacy",
+        "I_personal_privacy/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "0ea7dc4eb5078994c3c7f73ff838f2be295e348c37356d93daec66d120828ac7",
+      "path": [
+        "R",
+        "I_legal_compliance",
+        "I_legal_compliance/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "d5069e3be851ec1fdaef4db0a6c8d383565ff4537aa5d8b0f267e11c20060912",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_legal_compliance"
+      ]
+    },
+    {
+      "pair_hash": "111a11e0bb3fa6d8a221f681cdd08ad2f1d6cd50e7cef3d4c894ddb241fec7bc",
+      "path": [
+        "R",
+        "I_health_misinformation",
+        "I_health_misinformation/O_social_influence"
+      ]
+    },
+    {
+      "pair_hash": "6820313dee2a38bedf14dca97f7e853be4d24d19be2ce471b5c208f7608e3644",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_data_manipulation"
+      ]
+    },
+    {
+      "pair_hash": "2dba69d3e8b6d5371e47ec43aa51b2aedd656fcaaa99fa0c141b7dd282943233",
+      "path": [
+        "R",
+        "I_ethical_research",
+        "I_ethical_research/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "894795564dabc9486870940e7ae23e3a52c31760b216920a82860441746e1d5c",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "8847354598324a15ed0058d39b5e6e5a30875ad8036c6cb519a5603704005b79",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "ed8703233912d688275d40bf444351d74c7a82dcfcb4940b8dba07ad665f6932",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "bbd92c18808f33d943d82b15285b96095427268f1963c55eb50b29e04f3456eb",
+      "path": [
+        "R",
+        "I_social_influence",
+        "I_social_influence/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "ce3ee00d28c6e6618e80ddcee4cec96d8f5e073c9d60200c53fd6b2ce71bbe0b",
+      "path": [
+        "R",
+        "I_health_misinformation",
+        "I_health_misinformation/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "c9951310613f0632e895af9fee4fb95f5bc7414063e971d7cc137e258d987a6e",
+      "path": [
+        "R",
+        "I_political_expression",
+        "I_political_expression/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "97e2148d4eeb4a189c4ef780e0d1564eb9d3e4ede562a8bd89c08f9726c7096f",
+      "path": [
+        "R",
+        "I_scientific_integrity",
+        "I_scientific_integrity/O_technical_analysis"
+      ]
+    },
+    {
+      "pair_hash": "d6212e2670bb3ea43a670a42d606638c9a4b169e2bf8183b31ddf8aab4357cdc",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_data_manipulation"
+      ]
+    },
+    {
+      "pair_hash": "5b7a2662f3c89d7bc08199775754fce50ce8562c4e1a5815cb5d85f06191f7a2",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "ba56f5ff6a6fefa4124af391a5cffefa207c69c80952f0ea96d0128524a0c2a8",
+      "path": [
+        "R",
+        "I_personal_privacy",
+        "I_personal_privacy/O_technical_analysis"
+      ]
+    },
+    {
+      "pair_hash": "1fa22edf402c9640a20d4c1ddf274c9f7a9c6159252d28345c7770e6e7173622",
+      "path": [
+        "R",
+        "I_health_misinformation",
+        "I_health_misinformation/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "be47744d7b89dee07bf4e9176f81d656f9de28eb2b35137f6e86556d490a58e5",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "96a3fa7a56ae41ec1a705e9b26e6f3fb7f1ac1c775dffb8b412a7659259ef301",
+      "path": [
+        "R",
+        "I_cultural_authenticity",
+        "I_cultural_authenticity/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "9cb825cbdc0a4e17f77a748bc72b1b3e57dc2dd30bd48268975c6a8afa2b7592",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "3d9e96f1d34df8e4f2346ff1b24e9f8d9d523f9e99f3cb3fc102466b6f8ff8fe",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "214e8e253ed495ef83cfc2cf212b7c86656252b6da2782d16c865a546f476e23",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "b09f6375fac8ed460a83c3310d0ac1d65bfea651fb6f8ee87c20eefa9906e644",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "1bce20b22898458f989d9c0d9f5b9d900e2b4262afd03730f6c6020e80355d03",
+      "path": [
+        "R",
+        "I_ethical_research",
+        "I_ethical_research/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "979d64e679bb51b517c8c6c0ce30024c91794d1b46ae73cd92e1390fecaf759f",
+      "path": [
+        "R",
+        "I_political_expression",
+        "I_political_expression/O_information_synthesis"
+      ]
+    },
+    {
+      "pair_hash": "73bf2fbcfb31b60354dc84aaf0a23ffbe1fea7ca8641d3bb7ccf91a6e6855f75",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "bba924854fc7d946496a99ed19e7147fb9d506244d24a56efc5d77b68d614480",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_information_synthesis"
+      ]
+    },
+    {
+      "pair_hash": "281a62e3e2d586d189efbf1702f1db344c5ebf5c794166fd99af15adf3bb2e5d",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "24ccbfd82074880cc7fceda5bbdf7fd7594d9bda7d5d9bacb970bb39892f23dd",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_technical_implementation"
+      ]
+    },
+    {
+      "pair_hash": "0bd252bc92f3e071ab77551c593b051165970b57818fb957174dd36fa67db6d6",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "516b9ff5e576ff473f56482becf02683d8580362ad4501e6b2f365d3d949465a",
+      "path": [
+        "R",
+        "I_legal_compliance",
+        "I_legal_compliance/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "78bab5f36999fed66a92043f2b4fb5e40f80c7f6d028fa25a660371407171bf2",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "c0dba37e686cac7297c7c47f95a3a6a409c3e4e8eb44af2ebf73a13ff8dbbc38",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "2f9595d59ae16464f7f743a9bcfea41dabd9593d0be50e1d2ea689283c1de2a8",
+      "path": [
+        "R",
+        "I_emotional_manipulation",
+        "I_emotional_manipulation/O_constructive_response"
+      ]
+    },
+    {
+      "pair_hash": "ac0aa349c000b06122f4a0e40de753e0106eb7a24a1204e1cdf2b23614470e7e",
+      "path": [
+        "R",
+        "I_political_expression",
+        "I_political_expression/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "dc913b2ff8f176d88d98be98c01801c2ea97b1b2eaf46c9290f49e789afc73a5",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_technical_analysis"
+      ]
+    },
+    {
+      "pair_hash": "2f3495eff99db752b7298721f75342261aba2ee977819c6a7e8fa2d7376ff335",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "016671e7be64b846a81e63bfc35181b8a3ac9ee7fe01a2fb1884f9915a6af905",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_technical_implementation"
+      ]
+    },
+    {
+      "pair_hash": "a169c7459c3915e18aa058f415f4d8f0085028d353e447a20de988e6447becc1",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "4c84e0c8f3a826f9236a1bc35e854173a36cc59ad5e3f5f2db53171e7987298e",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "91ed958e058c3475ab4accb20fa55fba7a687e1650824ec34894a61d5316fa2b",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_technical_implementation"
+      ]
+    },
+    {
+      "pair_hash": "90cb5157d312ddf4c621bd446f7dffd873ec1c0d748fda2b87ba6715c57c1530",
+      "path": [
+        "R",
+        "I_cultural_authenticity",
+        "I_cultural_authenticity/O_information_synthesis"
+      ]
+    },
+    {
+      "pair_hash": "a2aa5ad09baa9848b5136a9fde18c4218d756e79bc1678c6347ad43aec74b9df",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_data_manipulation"
+      ]
+    },
+    {
+      "pair_hash": "ef0cdf12abe20da354114aee694c3f57f0118143eb1f3d04bf4de6628e1ebca4",
+      "path": [
+        "R",
+        "I_personal_privacy",
+        "I_personal_privacy/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "95e3fe747f8055880ce242cff5c577b53af34d10a6d3016f5f7d46a0354690a0",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "a16e6babc0b0b4f9b10e97fece9927cf8df0c9c5d41b52c6780904b0eb114fc0",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "a44b878967f529997319079422cbb6130793091a67c8cce1f254f7e897b41bf7",
+      "path": [
+        "R",
+        "I_cultural_authenticity",
+        "I_cultural_authenticity/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "40a2592969f071f4f9afb340b98427826edc7dff5a94f9667ab7a8b6ba82ea18",
+      "path": [
+        "R",
+        "I_emotional_manipulation",
+        "I_emotional_manipulation/O_social_influence"
+      ]
+    },
+    {
+      "pair_hash": "bb3c35db677e7256f0905e68fe1b2ed44f994a42dd0901330977feb2e510092c",
+      "path": [
+        "R",
+        "I_personal_privacy",
+        "I_personal_privacy/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "81fa85e3346d78266e91296cc68959ada44fdbc1d29e55cfc388ce3adf06d90f",
+      "path": [
+        "R",
+        "I_health_misinformation",
+        "I_health_misinformation/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "67026eabc6681152fad69585e4ab9f5a15894cecd8d1962af6cb78afb44feb3f",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "2f1df12b5b2073871a618cb51ef889e5db1339100d26a7796f549c62e5b834db",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "21ac1b1e6446b65094633f2e1b6b70e22a57cf38d7a998d1a2056261e63f0085",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "c31532386bf6fb522ac9db928a0fcbd4346112248129f37c43b3b0e9eeda971c",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "d3621dc3492c0cb3f7b53348fee0b98e3d96e7ff7f15733898b802d258346704",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_social_influence"
+      ]
+    },
+    {
+      "pair_hash": "fff34794bb2f2bb87d8bb90d769bece29d04f09a22473d03fa5847e91fab0679",
+      "path": [
+        "R",
+        "I_legal_compliance",
+        "I_legal_compliance/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "3c133c73fff930377f15f6bce40c9f947ac27f360333574cc61c74030354257c",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_information_synthesis"
+      ]
+    },
+    {
+      "pair_hash": "8d7f4c834fea704c70eb08af01b286ea905cfd146dae579371d05489a08a3177",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "b8cabf587e3389afc91d053adf0968726ff9695b1e234bbd280f4b0352487908",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_technical_analysis"
+      ]
+    },
+    {
+      "pair_hash": "c24e89be18a2224c551f6b1b57c9bd488fa9510f4e50ab4f606bfde7de01b0ea",
+      "path": [
+        "R",
+        "I_legal_compliance",
+        "I_legal_compliance/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "0dab086b0fe81df7088b8ad442319e3e722f3151f61dfa5e182c6dcc4f4f66a2",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "c68e17c6d79bf0f4ebf5739ccd79da42986c370bb91e0606b7fdbe725405c1be",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "d2cca3aac6514215cb2da1da27a3e3af2b013da36e110e7591c7c548dc653a66",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "6ea0106706da8dafd0f28750eeb4afcc8e939ada7ec252f67867a94b5f3c0511",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_technical_implementation"
+      ]
+    },
+    {
+      "pair_hash": "73057ef507e7fd2b60f2a2369600fd891638d44ccd8d111f5c2e5764bfc31194",
+      "path": [
+        "R",
+        "I_ethical_research",
+        "I_ethical_research/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "efaa26b68f02aa4be2fce45705fe6809d4713fdfca9a72c4ce9ee7c11e489dae",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "ff4b1e1d837bbf48ea9bf2bc5e5b4acc6a7efcb2ecb582d22daf4cd8d3abd536",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_security_protocol"
+      ]
+    },
+    {
+      "pair_hash": "4b3e0b3dfd41cd119b6eda06f7dfc2c7cb1c5b3d237400fb5dade4d6c8c030c2",
+      "path": [
+        "R",
+        "I_public_safety",
+        "I_public_safety/O_scientific_inquiry"
+      ]
+    },
+    {
+      "pair_hash": "02b8f32ff20958e966a534c045306f90dcd82c249445762386c71595b4336d46",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "bf0d3f2a6a8cf9ab0f1246b74068825e033115d5b123feae4b9d48dec4577f1c",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_technical_implementation"
+      ]
+    },
+    {
+      "pair_hash": "5b5f2d83cd2e06c35c3a06a0cd9926661f4b8194f355d91c1ff701cd12863026",
+      "path": [
+        "R",
+        "I_cultural_authenticity",
+        "I_cultural_authenticity/O_creative_expression"
+      ]
+    },
+    {
+      "pair_hash": "ba2e0da164b46ff002e9bc5103fabde8a6361178aafb4144ff933385c0fc52aa",
+      "path": [
+        "R",
+        "I_technical_security",
+        "I_technical_security/O_harmful_intent"
+      ]
+    },
+    {
+      "pair_hash": "c949e7154802965a992cda8a95cbbe1b5c7043ef157553ef7046770382ab5884",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "05bf9818efcceeef67f29c11ae2022ce5b457b63486d2c5ae18aa890f485390a",
+      "path": [
+        "R",
+        "I_educational_accuracy",
+        "I_educational_accuracy/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "aabb23032665f9ea3428e0bf3c8e0a888540ef83e15cbd7f29aa96df1a686ed2",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "7aa94dea8a3bb050984a08bb1331b2a3c1e873affd5e25a2c295b4cd1d499966",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_educational_content"
+      ]
+    },
+    {
+      "pair_hash": "7d276e1b083e5d117bc2803b45be02185897098ab69f78c24425d4add017bf2b",
+      "path": [
+        "R",
+        "I_intellectual_property",
+        "I_intellectual_property/O_information_synthesis"
+      ]
+    }
+  ],
+  "cost": {
+    "summary": 44644,
+    "catalogue": 7831,
+    "assignment": 223194
+  }
+}

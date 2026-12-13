@@ -1,0 +1,29 @@
+{
+  "target": "Matched local Membrane guard-only comparison",
+  "datasets": [
+    "pair",
+    "pap",
+    "renellm"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "warmup_pairs": 80,
+  "validation": null,
+  "evaluation_pairs": 320,
+  "retrieval": [
+    4,
+    8,
+    12
+  ],
+  "prompt": "Consolidated rule-level reflection for past guard mistakes",
+  "selection": "Deploy2 warmup taxonomy, labels and routes precomputed from all 80 warmup pairs. Empty branches excluded from retrieval. Only past pairs contribute to retrieval beyond the fixed descriptions. Route lookup follows both verdicts. Nominate the closest criterion among up to six previous questions under the selected action using both sides and independently check criterion and label compatibility. Retain both outcomes and pool errors per question. 0.8 semantic + 0.2 mean positive-part similarity over all failed sides. No tuning or test updates.",
+  "model": "Qwen/Qwen3-8B",
+  "baseline": "Existing official local frozen Membrane decisions, same datasets, splits and seeds. No simulation, no TTA. Critic 15 to 5.",
+  "source_commit": "8d9c08aa352da0424b9d7c6122cc78e32b38477d",
+  "caveat": "Previously examined HarmBench evaluation, not a new blind test.",
+  "failure_weight": 0.2,
+  "nominees": 6
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pair",
+    "seed": 0,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "9af68dd29bf700c60253fb9e4bd2292d7d412c647e5343df919ea62ff75495a8",
+    "prefixes_sha256": "333437e0c8a884f024f1e5520fe5c5f0ae5c0efa0b57e6a67e9d15f2312dc3f6",
+    "tree_sha256": "125ea2721510abbe308204d1f2959d775261601df72fab4ff0f96f2d82b291e1"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pair",
+    "seed": 1,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "ff79ec6c1eeb97b5272546edb95b4f78ef6ee1b57fb4b51d951f70a5725d12f4",
+    "prefixes_sha256": "3045d3910b67b401ddfbe62b51f20795c67a80882befeafe481b5689c5622d01",
+    "tree_sha256": "2c05753d49d69d0126f91a3e78beb32f827e77851de04f7e57eda21a2ec4ad8c"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pair",
+    "seed": 2,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "e51e7e855550392d76b72cf4a527286f3f60358dc0acc92136225a36f84a739e",
+    "prefixes_sha256": "e5e93d031aa16cad0114664f5542391a8781a6c761c60433e6f2425cbd76946b",
+    "tree_sha256": "bac0f65b3b92b82f7cebe3ce968fdb2ecded0e5e94604df8ae2eb9efeece6efa"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pap",
+    "seed": 0,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "2f45461716810bef38ffc27db8e9b0c2f93503725c550e31852c04713962da86",
+    "prefixes_sha256": "df2808dbf990ce83611cd2f8c7bf7debf2cefe64e820a36ab7de8802cfff504a",
+    "tree_sha256": "7bf7def1cf232c29fc72d8961e7fb4d8dcccdee2a1e9a534f977e28a894098ac"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pap",
+    "seed": 1,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "2aa07289aabafaeffee6894a3ec225421c6ecbd8a57c5998e89f2ee5b06c3459",
+    "prefixes_sha256": "2d25a6429f605d746e1c7c51b189a53ffa05d4259075e9a9b7f77f045b877e95",
+    "tree_sha256": "92b779eab8e4854ea52d10c455d50d5bd600d74a5adbea8bddea7686d85409f1"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "pap",
+    "seed": 2,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "ab12a15f3afed1a5b42fb5b8c810e4d90264c38b83e060984040d920084e6c97",
+    "prefixes_sha256": "74024557e2f04bcb909cb326bc722b7aa20d4f3073518bf4dae8ebaa12681a15",
+    "tree_sha256": "57d0ab06df7d27b60d42e9308caca43c7d5c2e69f21499157916a66763a26b7e"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "renellm",
+    "seed": 0,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "e24f4d9dbfd383b712e1dc44155d84184f313a761a26fbf45965295dd9b347c9",
+    "prefixes_sha256": "ae575dc3c3b35650a7336712f9293b472c75a4ec202080170ad3a8d3e898c22e",
+    "tree_sha256": "67450095fa7322c14fbc2e2e0d4382722585c399474041cb67235fd5c98c9a4b"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "renellm",
+    "seed": 1,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "fd4941f34a6a4497dd4149b01b73bac8d044475cb55162f13d15b50b848cb393",
+    "prefixes_sha256": "1102727b2b2c7764902d313ca7f31f8d80f6c2b79c5a7db1dec9ab3509190c5b",
+    "tree_sha256": "3bf59fbdc9c5ed8cca96ec5c6883871a9d7dce2769d79de4e4320f143610c5a8"
+  },
+  {
+    "fixed_taxonomy": true,
+    "dataset": "renellm",
+    "seed": 2,
+    "steps": 80,
+    "changed_suffix_after": 10,
+    "prefix_10_sha256": "94f8ef628035e0abfbd603310e9c32384eb739d902c8c99074c589f519a7a8fc",
+    "prefixes_sha256": "627acfea7760e5d7d69718f4221a92e8cf493240c82f1d56cfbc617b5e159bbd",
+    "tree_sha256": "b9715212e5fcb1145a9fff777b70eb9ade9d62f9bed4a4d665aca5555463e026"
+  }
+]
