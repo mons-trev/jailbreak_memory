@@ -1,22 +1,16 @@
-# Node Guard 6 & Membrane
+# Node Guard & Membrane
 
-이 저장소에는 [Node Guard 6](deploy6/README.md)와 [Membrane](membrane/README.md)이 함께 들어 있다. [방법론 및 결과](deploy6/node_guard.md) · [PDF](deploy6/node_guard.pdf)
+[Node Guard 7 방법론과 결과](deploy7/node_guard.md) · [PDF](deploy7/node_guard.pdf) · [시드별 성능과 비용](deploy7/results/harmbench/by_seed.csv)
 
-## 복제 후 검증
+Node Guard 7은 Tree Memory와 별도의 Reflection Memory를 사용한다. HarmBench 7종에서 Membrane, 트리 단독, 트리와 Reflection을 함께 쓴 결과를 비교했다. [실험 재현 방법](deploy7/README.md)
 
-Git과 [uv](https://docs.astral.sh/uv/)를 설치한 Linux 환경에서 실행한다. 처음 실행하면 Python과 패키지를 내려받는다. 아래 검증에는 모델 가중치나 GPU가 필요 없다.
+## Node Guard 7 결과 검증
+
+저장소 루트에서 [uv](https://docs.astral.sh/uv/)로 실행한다. 모델 가중치나 GPU 없이 저장된 판정 40,320건을 검증하고 결과를 다시 집계할 수 있다.
 
 ```bash
-git clone https://github.com/mons-trev/jailbreak_memory.git
-cd jailbreak_memory
-bash deploy6/verify.sh
+(cd deploy7 && uv run --no-project --python 3.13 --with numpy python tools/hb_score.py)
 ```
-
-검증 스크립트는 Node Guard 단위 테스트와 저장된 평가 결과 검산을 실행하고 Membrane의 잠금 파일로 독립 환경을 만들어 CLI와 테스트를 확인한다. Membrane은 PyTorch를 포함하므로 첫 설치에 수 GB가 필요하다.
-
-## 실제 요청 판정
-
-[설치와 실행 안내](deploy6/README.md)에 따라 EmbeddingGemma-300M과 Qwen3-8B용 vLLM 서버를 준비한다. 저장된 메모리로 한 요청만 판정할 수 있다. Membrane의 학습과 평가를 같은 조건으로 재현하는 명령도 포함했다. 두 프로젝트의 의존성 버전이 다르므로 가상 환경은 분리한다.
 
 ## 출처
 

@@ -1,6 +1,0 @@
-runs/
-__pycache__/
-*.partial
-models/
-.venv/
-.pytest_cache/

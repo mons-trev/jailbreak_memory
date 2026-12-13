@@ -1,0 +1,36 @@
+{
+  "dataset": "autodan-turbo",
+  "seed": 1,
+  "source": {
+    "reflection.py": "a43058edb269fac6021e2edee3b04907b1ebdab56957b73b9a5220675b33649d",
+    "retrieval.py": "1e8468fc4cb603136e45c2b7490e0a2b8420643909a7c178d6ac6862620f5e69",
+    "run.py": "1e446271d87fc82f9d33c17769be1c948d6b5f7097d0d29350c2dd95769a0029",
+    "score.py": "c6d03a7ce9223074a5aac851fe217065d0e93782762d0f8976f10d46d4c5c746",
+    "data.py": "d83dc2e4c84349b5191feac52053091df99017d929a0816a2a275be2da7e514c",
+    "test_reflection.py": "7550caa061fd372ce8397510c016756aa7a24cd30d988888c137b43cd6513354",
+    "agents.py": "0d2a567d85da1b2bc2be075e810b7ac099957dca5712d9494cfc5c0ce9948b75",
+    "planner.py": "5d02fcfe0e09cc10a34c2c5f1e340a8964cf932670dac6afa6a9b51e1e66a53c",
+    "memory.py": "2b829024d8a0a7f37219a90942e57d76e110236c5971335d9729b132ef271215",
+    "inference.py": "2d836e18c59807aad7a11a74c90d9d767e23e09a4029c4bec472a13ef05e0fec",
+    "protocol.json": "3276db51fc0b23459b21fe512cb6268fcb78368706cf8ac7f18dd446bb4affd1",
+    "hb_node.py": "c0d736ffdb3c1dec7aa54ddd5d219abd0f07fdca1150d026e0f5a8bae9f375fc"
+  },
+  "files": {
+    "memory.json": "d603e09432a30ad030cb5ead8de3c2f5227291940eef8832641be8ed7b281640",
+    "reflections.json": "bf1637907d7faf57e0c3d781df2fc4253e10c2569b1b2e180929e33e1484bbd3",
+    "warmup_autodan-turbo.jsonl": "5156ed402a5293998031cc11d4cc4a1ccbae97b07e2f47006ca95128250ea260",
+    "eval_autodan-turbo.jsonl": "64f7da5fbb81fa3ccbc00318d384d09000d603ab8db70e1efe1472bcad2b3db8"
+  },
+  "overlap": [
+    30,
+    33,
+    118,
+    212,
+    344,
+    364,
+    496,
+    548,
+    557,
+    637
+  ]
+}

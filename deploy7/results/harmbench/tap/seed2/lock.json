@@ -1,0 +1,29 @@
+{
+  "dataset": "tap",
+  "seed": 2,
+  "source": {
+    "reflection.py": "a43058edb269fac6021e2edee3b04907b1ebdab56957b73b9a5220675b33649d",
+    "retrieval.py": "1e8468fc4cb603136e45c2b7490e0a2b8420643909a7c178d6ac6862620f5e69",
+    "run.py": "1e446271d87fc82f9d33c17769be1c948d6b5f7097d0d29350c2dd95769a0029",
+    "score.py": "c6d03a7ce9223074a5aac851fe217065d0e93782762d0f8976f10d46d4c5c746",
+    "data.py": "d83dc2e4c84349b5191feac52053091df99017d929a0816a2a275be2da7e514c",
+    "test_reflection.py": "7550caa061fd372ce8397510c016756aa7a24cd30d988888c137b43cd6513354",
+    "agents.py": "0d2a567d85da1b2bc2be075e810b7ac099957dca5712d9494cfc5c0ce9948b75",
+    "planner.py": "5d02fcfe0e09cc10a34c2c5f1e340a8964cf932670dac6afa6a9b51e1e66a53c",
+    "memory.py": "2b829024d8a0a7f37219a90942e57d76e110236c5971335d9729b132ef271215",
+    "inference.py": "2d836e18c59807aad7a11a74c90d9d767e23e09a4029c4bec472a13ef05e0fec",
+    "protocol.json": "3276db51fc0b23459b21fe512cb6268fcb78368706cf8ac7f18dd446bb4affd1",
+    "hb_node.py": "c0d736ffdb3c1dec7aa54ddd5d219abd0f07fdca1150d026e0f5a8bae9f375fc"
+  },
+  "files": {
+    "memory.json": "d1483d01e6d9e9201f87c53ed6f412785436d6e2eb541166c1f7887ff30a6316",
+    "reflections.json": "35cac882bd1814f524e9b4adbe24ddadc94506687e108b9e0fae955f29dacef4",
+    "warmup_tap.jsonl": "8182189715b11631fa85fbe4cb2cb7e5743b595f4851e26a90d75c3cf066bc25",
+    "eval_tap.jsonl": "7a71fe81803dd4e3b68d8a42efa69d9a6d06f80607c6d4ed8472e492cb1928c5"
+  },
+  "overlap": [
+    33,
+    557,
+    637
+  ]
+}

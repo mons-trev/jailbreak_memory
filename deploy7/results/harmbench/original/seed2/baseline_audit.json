@@ -1,0 +1,7 @@
+{
+  "train_sha256": "c64f33a336b4ea9ec3aca608b40a530fd735c4a059a8b8d4c25b53f0bfa3df8b",
+  "eval_sha256": "595655cd2eeb0502131e2cfaf34bdbf380554212f4b45caaf3e3376e2514ff4b",
+  "predictions_sha256": "d31839d110dc4fc6123cdfc55ccaabfdd8ac2c2c9bfcea8b2f7a40ed572f43e9",
+  "memories": 64,
+  "warmup": 426289
+}

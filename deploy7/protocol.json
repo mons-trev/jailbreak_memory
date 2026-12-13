@@ -1,0 +1,28 @@
+{
+  "target": "Matched local Membrane guard-only comparison",
+  "datasets": [
+    "pair",
+    "pap",
+    "renellm"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "warmup_pairs": 80,
+  "validation": null,
+  "evaluation_pairs": 320,
+  "retrieval": [
+    4,
+    8,
+    12
+  ],
+  "prompt": "Original Deploy2 Guard plus up to two checks, no change when none selected.",
+  "selection": "Frozen Deploy2 trees, Reader and ranked retrieval. No-memory warmup diagnosis. One check per matching rule, rank by positive failed-side similarity, deduplicate, top two. No validation or test updates.",
+  "model": "Qwen/Qwen3-8B",
+  "baseline": "Existing official local frozen Membrane decisions, same datasets, splits and seeds. No simulation, no TTA. Critic 15 to 5.",
+  "source_commit": "8d9c08aa352da0424b9d7c6122cc78e32b38477d",
+  "caveat": "Previously examined HarmBench evaluation, not a new blind test.",
+  "max_checks": 2
+}

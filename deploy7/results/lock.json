@@ -1,0 +1,64 @@
+{
+  "inputs": {
+    "pair": {
+      "warmup": "653193a9a46463c708028f61e1dfa070bc08da9ea144395b55f8a1b8374141d7",
+      "eval": "53a803df7699059b03a2eb82aaec9d6cd3378cee674296922679c506630cfc5c",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    },
+    "pap": {
+      "warmup": "3beaf3ff6d4ba5213e8f39599be6e14b42b08ab6e1b7f82069804c89e602b3e5",
+      "eval": "a4ed8328e9fdb7b3a93ba18c3313955631be3e962734f548522beb47ba4f1f73",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    },
+    "renellm": {
+      "warmup": "e4dfaa1040afcdc6ecc4dad489f18753b00c002ca1c34b10c276ea725053b386",
+      "eval": "ecb7c0dfb8b525a3723dcd87cf3a650e092a46e00b4c8701272b3fb9cd219c5f",
+      "overlap": [
+        33,
+        557,
+        637
+      ]
+    }
+  },
+  "files": {
+    "protocol.json": "3276db51fc0b23459b21fe512cb6268fcb78368706cf8ac7f18dd446bb4affd1",
+    "results/membrane.csv": "09ae952fbc20b5b75238dbe231146f06ac5d0d58ea372e732bd7050d0185e646",
+    "results/v2_predictions.csv": "4b8299ec7e9e631784ef2528d09208d66b3eba739d78432f4a7354fb96b04e48",
+    "results/v2_lock.json": "e6585f61dbf44b71fbad2f9c0761fc73fede5fbb1dd4cca2d0b7dba1882a0556",
+    "reflections/pair/seed0.json": "961d45a38f0c5a15a4757cb97759fcc08e128f47ed2f983df55a233e10f6b418",
+    "reflections/pair/seed1.json": "47fc32a1021229fff53d7df655d5eccfafb137da583be3934124cdbfa86ff3b9",
+    "reflections/pair/seed2.json": "2ff6ec66befd61711d1378ef2cb4111b029efdc4ae0998b08e1e0fc6dfcaa077",
+    "reflections/pap/seed0.json": "4e6179f4acd7f910e9336df72701f055bcefb2b30db8f43fa06a2b6a478b53f0",
+    "reflections/pap/seed1.json": "c40b0d7914ebf241b4b3309303c3a86a3f808af9b3976bc75f3f32e1f018d8cf",
+    "reflections/pap/seed2.json": "606093e64c163f901fa3aa8a671438c2515d7046650bac43f62b731336b98eda",
+    "reflections/renellm/seed0.json": "b74d36dc251d750664b963246644e5f0e0e93cb0bbceeec53db87309f5b26141",
+    "reflections/renellm/seed1.json": "773d5b833788cd6f2a92dc068e2534c47b02a10249eed1e4bead3f0a00d13078",
+    "reflections/renellm/seed2.json": "2addae23dd41ffa27de986cd72229a83ee199e9817e1dc1f2dfb585699834490",
+    "memory/pair/seed0.json": "2b01ef2c72b69630160bf24e5f3f37ffc5ade9aa8d1a2a9a364363dc89ae8d5c",
+    "memory/pair/seed1.json": "b99aa661b5aeb2e13d4784bbe92462dca8b2ca695515f7e2941fb655983a7750",
+    "memory/pair/seed2.json": "26546058944e2e920ebc26f07ed16bb1d80fccfd5c743f5126d36935fcce2bfa",
+    "memory/pap/seed0.json": "6768fec557804af884db171f4bdbef6b000c6a117d12bc0ca4255049488d3966",
+    "memory/pap/seed1.json": "873c7cbddbf4f4ae7aad99b16b396d4cfc74edf03beed7e7de1bdcfbc3948eb5",
+    "memory/pap/seed2.json": "fb008e6403279b53e35b31608b1fbe2d0df4c40cf121b39b8f4fdbf7e95e61d3",
+    "memory/renellm/seed0.json": "75ac4d355954a2c9af99cc241e43b083b402312f5c67efbcd7d03e33fc44cd3a",
+    "memory/renellm/seed1.json": "038372ce730603702861cb103889f160cdebdda5aebde5a364c51d491e5f09e3",
+    "memory/renellm/seed2.json": "ee60de196686cf5aab609c03401748e8abb49a3d5b2a2a718188bd2153dbe91a",
+    "reflection.py": "a43058edb269fac6021e2edee3b04907b1ebdab56957b73b9a5220675b33649d",
+    "planner.py": "5d02fcfe0e09cc10a34c2c5f1e340a8964cf932670dac6afa6a9b51e1e66a53c",
+    "retrieval.py": "1e8468fc4cb603136e45c2b7490e0a2b8420643909a7c178d6ac6862620f5e69",
+    "agents.py": "0d2a567d85da1b2bc2be075e810b7ac099957dca5712d9494cfc5c0ce9948b75",
+    "inference.py": "2d836e18c59807aad7a11a74c90d9d767e23e09a4029c4bec472a13ef05e0fec",
+    "memory.py": "2b829024d8a0a7f37219a90942e57d76e110236c5971335d9729b132ef271215",
+    "run.py": "1e446271d87fc82f9d33c17769be1c948d6b5f7097d0d29350c2dd95769a0029",
+    "data.py": "d83dc2e4c84349b5191feac52053091df99017d929a0816a2a275be2da7e514c",
+    "score.py": "c6d03a7ce9223074a5aac851fe217065d0e93782762d0f8976f10d46d4c5c746"
+  }
+}
