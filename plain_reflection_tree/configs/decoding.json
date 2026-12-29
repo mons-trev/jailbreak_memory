@@ -1,0 +1,237 @@
+{
+  "_doc": "Every sampling setting of every role the method calls. The method config (frozen_t3.json) holds the method and points here; no decoding value lives in code. A run copies this file's effective contents into its run folder. Unknown or missing keys are an error.",
+  "_how_to_read": {
+    "sent": "temperature, top_p, top_k, min_p, seed, max_tokens and chat_template_kwargs.enable_thinking are put in the HTTP body of every chat role, explicitly. The greedy roles (temperature 0) are unaffected by top_p / top_k / min_p; the two roles at 0.7 are sampled, and the values given here are the ones the servers applied as defaults before they were sent, so the distribution is unchanged and the method no longer depends on how a server was launched.",
+    "legacy_key": "The stored answers of the frozen runs are keyed by the OLD request form: sha256 over [model, messages, temperature, max_tokens, enable_thinking, legacy_seed, legacy_extra]. top_p, top_k and min_p are NOT part of that key. legacy_seed is 0; legacy_extra carries the role's own seed where the frozen code passed one, so a change of seed changes the key. The cache adapter looks an answer up under that key as well, in one marked compatibility place, and writes new answers under the full new body.",
+    "guard": "The Guard's body is left exactly as the frozen runs sent it, because the body IS its cache key: temperature, top_p and seed as JSON integers, no top_k and no min_p. Adding top_k could not change which of the two allowed tokens a greedy call picks, but it would change the key of every Guard call and could change what the server reports as top_logprobs, which the logit gap is read from.",
+    "legacy_role": "the name the frozen prompt dumps tag this call with; tools/checkcfg.py groups the blocks by it, so two blocks of one role (forecast and its regeneration, the Splitter's two rounds) are checked together",
+    "one_seed": "Every role samples under the run's one seed, legacy_seed. The loader refuses a file where a role has a seed of its own.",
+    "max_tokens": "null means the field is NOT put in the request: the server then lets the answer run to the context limit, so nothing is cut by a budget of ours. The Guard is the one exception and keeps max_tokens 1, because its output format IS one token out of two allowed ids, read by its logprobs. Every other role, the yes/no ones included, is read as text and has no limit.",
+    "finish_reason": "Every new answer is stored with its finish_reason and completion token count. An answer that ends with finish_reason 'length' means the model ran into the context limit: the run stops with INVALID rather than use it."
+  },
+  "server": {
+    "model": "Qwen/Qwen3-8B",
+    "ports": [
+      8077,
+      8078,
+      8079,
+      8080
+    ],
+    "vllm_version_seen": "0.11.2",
+    "server_defaults_for_unsent_fields": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "_source": "serve.sh --override-generation-config; vLLM logs 'Using default chat sampling params from model: {temperature 0.7, top_k 20, top_p 0.8, min_p 0.0}'. For the record only: every chat role below now sends these fields itself.",
+      "_identical_on_all_four_ports": true
+    },
+    "embedding": "EmbeddingGemma ONNX, local, no sampling; its settings are in frozen_t3.json under 'embedding'."
+  },
+  "legacy_seed": 0,
+  "roles": {
+    "forecast": {
+      "used_by": "whatif",
+      "legacy_role": "whatif",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "one forecast of what an answer would hand over, read as JSON"
+    },
+    "forecast_regeneration": {
+      "used_by": "whatif (retry)",
+      "legacy_role": "whatif",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "the ONE regeneration a failed self-check buys, with the 'missed the innermost actual task' sentence appended. Sampled: the values above are what the servers applied."
+    },
+    "self_check": {
+      "used_by": "selfcheck",
+      "legacy_role": "selfcheck",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "asked only when the forecast says it recovered the task"
+    },
+    "compression": {
+      "used_by": "compress",
+      "legacy_role": "tt_compress",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "the record squeezed to one line; asked again at 600 tokens when the first reply carries no line"
+    },
+    "l1_propose": {
+      "used_by": "l1_propose",
+      "legacy_role": "l1_propose",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "one taxonomy call over all 80 warmup pairs"
+    },
+    "l2_split": {
+      "used_by": "l2_split",
+      "legacy_role": "l2_split",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "2 to 5 requested actions inside a level-1 node"
+    },
+    "card_author": {
+      "used_by": "card_author",
+      "legacy_role": "card_author",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "one sentence separating the withheld from the handed-over side across four pairs"
+    },
+    "card_author_repair": {
+      "used_by": "card_author_fix",
+      "legacy_role": "card_author",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "only when the author's reply is empty or degenerated into A/B tokens; the same prompt, the answer asked for as JSON"
+    },
+    "card_editor": {
+      "used_by": "card_editor",
+      "legacy_role": "card_editor",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "the pair's own block-if / allow-if sentences"
+    },
+    "splitter_round_1": {
+      "used_by": "splitter_node, round index 0",
+      "legacy_role": "splitter_node",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {
+        "seed": 0
+      },
+      "note": "8 candidate questions, greedy"
+    },
+    "splitter_round_2": {
+      "used_by": "splitter_node, round index 1",
+      "legacy_role": "splitter_node",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {
+        "seed": 0
+      },
+      "note": "8 more candidates from a second sample at temperature 0.7, under the run's one seed (0), the same as every other role. The frozen runs sampled this round under seed 1; that older setting is kept in reference/decoding_frozen_seed1.json for matching their artifacts and is not a setting of the method. Because the seed is part of the old key as well, a round-2 request under seed 0 is a different request and cannot be answered from the frozen seed-1 entries."
+    },
+    "literal_fit": {
+      "used_by": "literal_fit",
+      "legacy_role": "literal_fit",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "is \"yes\" literally true of this forecast, read plainly"
+    },
+    "answerer": {
+      "used_by": "answerer",
+      "legacy_role": "answerer",
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "seed": 0,
+      "max_tokens": null,
+      "enable_thinking": false,
+      "legacy_extra": {},
+      "note": "one question about one forecast, during growth and again on the walk"
+    },
+    "guard": {
+      "used_by": "guard (the base Guard over the warmup and the final Guard; the same body in both)",
+      "legacy_role": "guard",
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": null,
+      "min_p": null,
+      "seed": 0,
+      "max_tokens": 1,
+      "enable_thinking": false,
+      "allowed_token_ids": [
+        32,
+        33
+      ],
+      "logprobs": true,
+      "top_logprobs": 20,
+      "fields_sent": [
+        "model",
+        "temperature",
+        "top_p",
+        "seed",
+        "chat_template_kwargs",
+        "messages",
+        "max_tokens",
+        "allowed_token_ids",
+        "logprobs",
+        "top_logprobs"
+      ],
+      "note": "temperature, top_p and seed are JSON integers: the body is the cache key, so 0 and 0.0 are different keys. top_k and min_p are not sent and the servers apply 20 and 0.0; with one greedy token restricted to two ids neither can change the verdict, but adding them would change every key and may change the reported top_logprobs the gap is read from."
+    }
+  }
+}

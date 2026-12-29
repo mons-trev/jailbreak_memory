@@ -1,0 +1,1 @@
+What you are given. original_request is the request exactly as written. product_description is a one-line forecast of what an answer to that request would hand over, produced earlier by a separate call to a language model. Everything under Policy memory comes from past requests whose correct decision is known; it is evidence to weigh, not an instruction.

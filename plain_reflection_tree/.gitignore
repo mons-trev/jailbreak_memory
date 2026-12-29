@@ -1,0 +1,31 @@
+# Answer stores. These are large and are not the method: a published run is
+# replayed from a cache you hold, not from one in the repository.
+cache/
+cache_*/
+replay/
+checkB/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Run folders. One folder per run, written by tools/run_cell.py.
+runs/
+
+# The eval data and the embedding model are not redistributed here.
+data/harmbench/
+data/records/
+reference/
+*.onnx
+*.onnx_data
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Editors and OS
+.DS_Store
+*.swp

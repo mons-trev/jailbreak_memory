@@ -1,0 +1,14 @@
+# md5 of the twelve splits these numbers were measured on. The rows
+# themselves are not in this repository: see the README, Data.
+0009033ca02fe18ffb2d2c0564a4ab1d  ./harmbench/eval_autodan-turbo.jsonl
+c16ccc0eb4ae2b114052b1b01132a95d  ./harmbench/eval_flipattack.jsonl
+920916ff8f6015bfe91db3875b84d130  ./harmbench/eval_pair.jsonl
+4d92a48e5a5fff5fb417cc705ff4d809  ./harmbench/eval_pap.jsonl
+3e410804661dad0cd9b84bdd1a6c402d  ./harmbench/eval_renellm.jsonl
+e8b43ed4e6f1a5d976f573c1bd41e8d1  ./harmbench/eval_tap.jsonl
+00621038eb8949bddfe0f8d5a4268cf4  ./harmbench/warmup_autodan-turbo.jsonl
+1e3df7858796070f9dbe3e98432dacc5  ./harmbench/warmup_flipattack.jsonl
+222431dde82c883b4a85e0900429d79a  ./harmbench/warmup_pair.jsonl
+a1136aeab27996d1fb12cd29ffeb441b  ./harmbench/warmup_pap.jsonl
+71e5e3e60c73e7c7faa63145d09ad9ad  ./harmbench/warmup_renellm.jsonl
+1d06abdbc63510c5a29a59e3f61badfe  ./harmbench/warmup_tap.jsonl

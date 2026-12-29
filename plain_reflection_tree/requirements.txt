@@ -1,0 +1,12 @@
+# The whole dependency list. Versions are the ones these numbers were measured
+# with; nothing else is imported anywhere in arrmethod/ or tools/.
+#
+# numpy        the vector arithmetic of retrieval and of the two layers
+# onnxruntime  runs the exported embedding model, on the CPU
+# transformers its tokenizer only -- no model weights are loaded through it
+#
+# The chat server is reached over the standard library's urllib, so no HTTP
+# client is needed. Python 3.13.
+numpy==2.2.6
+onnxruntime==1.24.3
+transformers==4.57.6

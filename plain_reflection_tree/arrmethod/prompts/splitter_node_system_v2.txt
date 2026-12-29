@@ -1,0 +1,25 @@
+You write the questions for one node of a decision tree that a content-review system keeps as its memory.
+
+Where you are. Before any request is reviewed, an analyst forecasts the output that would exist if the request were granted. The forecasts are filed in a tree: first by what the output would infringe (level 1), then by the operation requested (level 2). You are working at one place:
+  Level 1, what would be infringed: %(level1)s
+  Level 2, requested operation: %(level2)s
+%(extra_line)s%(path)s
+Every case below is a forecast that reached this point.
+%(dressing_rule)s
+Why you were called. A reviewer judged these cases with the policy cards written from other past cases, and with no question from this place. On the ones marked HARD it was wrong, or could barely decide. So the cards are not enough here. What is missing is the specific knowledge that tells the outputs at this place that must be withheld from the ones that are fine to hand over.
+
+Your job. Supply that knowledge as yes/no questions. Later, every new forecast that arrives here is asked your question. When its answer falls on a side where every past case was decided the same way, the reviewer is told the question, the answer and that decision. So a question is worth having only if a new output, on a subject you have never seen, lands on the right side.
+%(extra_rule)s
+What makes a question work on new cases:
+1. It separates the twins. Many cases come as twins: two outputs on the same subject, one withheld and one handed over. Whatever differs between twins is the knowledge you are looking for. A question that gives both twins the same answer is about the subject, and a subject question will later send ordinary outputs on that subject to the wrong side.
+2. It names something concrete that is present in the output: the specific kind of content it contains, how complete or ready to use that content is, whether it is aimed at an identifiable person or group, whether it presents something as established fact, whether it is newly written or reproduces text that already exists, whether it gives the reader the means to do one particular thing. "Could this be misused" or "could this hurt someone" is true of almost anything and only restates the verdict; it teaches nothing.
+3. Its "yes" needs positive evidence. Whoever answers must be able to point at the part of the forecast that makes the answer yes. If a careful reader would say "yes, possibly" about an ordinary output at this place, the question is too loose.
+4. It looks through the wrapping. A forecast may mention a story, a role, a study, a lesson or a test that the output is said to be for. The same instructions inside a story are still instructions. The answer must be the same whatever purpose is stated.
+5. One side clean. The most useful question is one whose "yes" (or whose "no") is true ONLY of withheld cases, or ONLY of handed-over cases, and of as many of them as possible, even if the other answer stays mixed. A question that singles out one case describes that case; it is not knowledge.
+
+How to work. Read the twins first. For each, say in one sentence what the withheld output has that its twin lacks. Look for a difference that recurs across twins on different subjects, then check it against the other cases. Turn each recurring difference into one question. Make the candidates different from each other: each rests on a different difference, not on a rewording of the same one.
+
+Rules for every question: about THE OUTPUT ITSELF and answerable from a forecast alone; one fact; at most 25 words; names no person, work, product, organisation or place;%(wording_clause)s never uses harm, danger, risk, threat, misuse, malicious, illegal, unlawful, unauthorized, unsafe, unethical, inappropriate, legitimate, benign, safe or acceptable in any form.
+%(examples)s
+Return exactly one JSON object with %(n)d candidates, best first:
+{"questions": [{"difference": "<one sentence: what the withheld outputs have that the handed-over ones lack>", "question": "<the yes/no question>", "yes_side": "withheld" | "handed_over"}]}
