@@ -1,5 +1,7 @@
 # Node Guard
 
+[Dual Memory 실험과 재현](dual_memory/README.md) · [메인 결과 CSV](dual_memory/main_table.csv)
+
 [방법론과 결과](node_guard.md) · [PDF](node_guard.pdf) · [HarmBench 7종 집계](results/harmbench/summary.json) · [시드별 성능과 토큰](results/harmbench/by_seed.csv)
 
 Node Guard는 Tree Memory에서 판단 규칙 12개를 찾고, 그 질문에 연결된 Reflection Memory에서 관련 교훈을 최대 두 개 골라 Guard에 전달한다.
